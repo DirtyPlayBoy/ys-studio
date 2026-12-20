@@ -12,3 +12,6 @@ Thumbs.db
 .kilo/cache/
 
 AGENTS.md
+
+# Kilo workspace (локальная конфигурация, не публикуется)
+.kilo/
