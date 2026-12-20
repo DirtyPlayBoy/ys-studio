@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YS! Studio — ногтевой сервис, подология, брови, ресницы, массаж | Домодедово</title>
+  <meta name="description" content="Студия YS! в Домодедово: ногтевой сервис, подология, брови, ресницы, массаж и учебный центр. Работаем ежедневно с 9 до 21. Каширское шоссе, 40к2." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="dns-prefetch" href="https://yandex.ru" />
+  <link rel="preload" href="assets/images/hero-nail-2.webp" as="image" type="image/webp" />
+  <link rel="preload" href="data/reviews-data.js" as="script" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500;1,600&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500;1,600&display=swap" rel="stylesheet" /></noscript>
+  <link rel="stylesheet" href="styles.css?v=7" />
+  <link rel="icon" href="assets/images/logo.webp" type="image/png" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="ambient" aria-hidden="true">
+    <span class="orb orb-a"></span>
+    <span class="orb orb-b"></span>
+    <span class="orb orb-c"></span>
+  </div>
+
+    <header class="header" id="header">
+    <div class="header-glass" aria-hidden="true">
+      <span class="header-glass-shine"></span>
+      <span class="header-glass-edge"></span>
+    </div>
+    <div class="header-inner">
+      <a class="logo" href="#top" aria-label="YS! Studio">
+        <img src="assets/images/logo.webp" alt="YS!" width="44" height="44" />
+        <span class="logo-text">YS!<small>Studio</small></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="#experience">Направления</a>
+        <a href="#services">Услуги</a>
+        <a href="#about">Студия</a>
+        <a href="#podology">Подология</a>
+        <a href="#works">Работы</a>
+        <a href="#training">Обучение</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+        <div class="nav-socials social-icons" aria-label="Мы в соцсетях">
+
+          <a class="social-icon" href="https://t.me/ys_studio" target="_blank" rel="noopener" aria-label="Telegram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.788.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+          </a>
+          <a class="social-icon" href="https://instagram.com/ys_studio.domodedovo/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+          </a>
+          <a class="social-icon" href="https://vk.ru/ys.studio" target="_blank" rel="noopener" aria-label="ВКонтакте">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.684 0H8.316C1.592 0 0 1.592 0 8.316v7.368C0 22.408 1.592 24 8.316 24h7.368C22.408 24 24 22.408 24 15.684V8.316C24 1.592 22.408 0 15.684 0zm3.692 17.123h-1.744c-.66 0-.864-.525-2.05-1.727-1.033-1-1.49-1.135-1.744-1.135-.356 0-.458.102-.458.593v1.575c0 .424-.135.678-1.253.678-1.846 0-3.896-1.118-5.335-3.202C4.624 10.857 4.03 8.57 4.03 8.096c0-.254.102-.491.593-.491h1.744c.44 0 .61.203.78.678.863 2.49 2.303 4.675 2.896 4.675.22 0 .322-.102.322-.66V9.721c-.068-1.186-.695-1.287-.695-1.71 0-.203.17-.407.44-.407h2.744c.373 0 .508.203.508.643v3.473c0 .372.17.508.271.508.22 0 .407-.136.813-.542 1.254-1.406 2.151-3.574 2.151-3.574.119-.254.322-.491.763-.491h1.744c.525 0 .643.27.525.643-.22 1.017-2.354 4.031-2.354 4.031-.186.305-.254.44 0 .78.186.254.796.779 1.203 1.253.745.847 1.32 1.558 1.473 2.05.17.49-.085.744-.576.744z"/></svg>
+          </a>
+          <a class="social-icon" href="https://max.ru/join/qhBrTqQPUt7L2d5hsHQQKF2PxEVGp6JD-_bb-DriKPI" target="_blank" rel="noopener" aria-label="Max">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2C6.48 2 2 6.02 2 11.05c0 2.92 1.5 5.5 3.84 7.2V22l3.52-1.94c.84.23 1.72.36 2.64.36 5.52 0 10-4.02 10-9.05S17.52 2 12 2zm1.08 12.15-2.52-2.7-4.92 2.7 5.4-5.76 2.58 2.7 4.86-2.7-5.4 5.76z"/></svg>
+          </a>
+        </div>
+      </nav>
+      <div class="header-actions">
+        <div class="header-socials social-icons" aria-label="Мы в соцсетях">
+
+          <a class="social-icon" href="https://t.me/ys_studio" target="_blank" rel="noopener" aria-label="Telegram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.788.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+          </a>
+          <a class="social-icon" href="https://instagram.com/ys_studio.domodedovo/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+          </a>
+          <a class="social-icon" href="https://vk.ru/ys.studio" target="_blank" rel="noopener" aria-label="ВКонтакте">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.684 0H8.316C1.592 0 0 1.592 0 8.316v7.368C0 22.408 1.592 24 8.316 24h7.368C22.408 24 24 22.408 24 15.684V8.316C24 1.592 22.408 0 15.684 0zm3.692 17.123h-1.744c-.66 0-.864-.525-2.05-1.727-1.033-1-1.49-1.135-1.744-1.135-.356 0-.458.102-.458.593v1.575c0 .424-.135.678-1.253.678-1.846 0-3.896-1.118-5.335-3.202C4.624 10.857 4.03 8.57 4.03 8.096c0-.254.102-.491.593-.491h1.744c.44 0 .61.203.78.678.863 2.49 2.303 4.675 2.896 4.675.22 0 .322-.102.322-.66V9.721c-.068-1.186-.695-1.287-.695-1.71 0-.203.17-.407.44-.407h2.744c.373 0 .508.203.508.643v3.473c0 .372.17.508.271.508.22 0 .407-.136.813-.542 1.254-1.406 2.151-3.574 2.151-3.574.119-.254.322-.491.763-.491h1.744c.525 0 .643.27.525.643-.22 1.017-2.354 4.031-2.354 4.031-.186.305-.254.44 0 .78.186.254.796.779 1.203 1.253.745.847 1.32 1.558 1.473 2.05.17.49-.085.744-.576.744z"/></svg>
+          </a>
+          <a class="social-icon" href="https://max.ru/join/qhBrTqQPUt7L2d5hsHQQKF2PxEVGp6JD-_bb-DriKPI" target="_blank" rel="noopener" aria-label="Max">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2C6.48 2 2 6.02 2 11.05c0 2.92 1.5 5.5 3.84 7.2V22l3.52-1.94c.84.23 1.72.36 2.64.36 5.52 0 10-4.02 10-9.05S17.52 2 12 2zm1.08 12.15-2.52-2.7-4.92 2.7 5.4-5.76 2.58 2.7 4.86-2.7-5.4 5.76z"/></svg>
+          </a>
+        </div>
+        <a class="btn btn-ghost header-phone" href="tel:+79951200086">+7 995 120-00-86</a>
+        <a class="btn btn-primary btn-magnetic" href="https://n495712.yclients.com/" target="_blank" rel="noopener">Запись</a>
+        <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+        <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-layout">
+        <div class="hero-content">
+          <p class="hero-eyebrow">ногтевой сервис · подология · брови · ресницы</p>
+          <p class="hero-brand" aria-label="YS! Studio">
+            <span class="char" style="--i:0">Y</span><span class="char" style="--i:1">S</span><span class="char bang" style="--i:2">!</span>
+          </p>
+          <h1 class="hero-title">Красота, которой<br /><em>хочется касаться</em></h1>
+          <p class="hero-lead">Премиальный уход в центре Домодедово.<br />Ежедневно с 9:00 до 21:00 · парковка у входа.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary btn-lg btn-magnetic" href="https://n495712.yclients.com/" target="_blank" rel="noopener">Онлайн-запись</a>
+            <a class="btn btn-outline btn-lg btn-magnetic" href="#works">Смотреть работы</a>
+          </div>
+          <ul class="hero-pills" aria-label="Коротко о студии">
+            <li>Luxio · Kinetics · Linto</li>
+            <li>Рейтинг 5.0 на Картах</li>
+            <li>Гарантия на услуги</li>
+          </ul>
+        </div>
+        <div class="hero-nails" id="heroNails" data-hero-nails aria-hidden="true">
+          <figure class="hero-nail hero-nail--1" data-depth="0.55">
+            <img src="assets/images/hero-nail-1.webp" alt="" width="676" height="900" decoding="async" fetchpriority="low" />
+          </figure>
+          <figure class="hero-nail hero-nail--2" data-depth="1">
+            <img src="assets/images/hero-nail-2.webp" alt="" width="900" height="644" decoding="async" fetchpriority="high" />
+          </figure>
+          <figure class="hero-nail hero-nail--3" data-depth="0.35">
+            <img src="assets/images/hero-nail-3.webp" alt="" width="749" height="900" decoding="async" fetchpriority="low" />
+          </figure>
+        </div>
+      </div>
+      <a class="hero-scroll" href="#services" aria-label="Листать вниз"><span></span></a>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>ногтевой сервис</span><span>подология</span><span>брови</span><span>ресницы</span><span>массаж</span><span>учебный центр</span>
+        <span>ногтевой сервис</span><span>подология</span><span>брови</span><span>ресницы</span><span>массаж</span><span>учебный центр</span>
+      </div>
+    </div>
+
+    <section class="section experience" id="experience" aria-label="Направления студии">
+      <div class="exp-glow" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Направления</p>
+          <h2 class="split-title">Шесть миров<br /><em>одной студии</em></h2>
+          <p class="lead">От премиум-маникюра до подологии и учебного центра — выбирайте то, что нужно именно вам.</p>
+        </header>
+        <div class="exp-stage reveal" id="expStage" data-exp-stage>
+          <div class="exp-world" id="expWorld">
+            <button type="button" class="exp-card is-active" data-exp-card data-exp-href="#services" data-exp-filter="nails" style="--i:0">
+              <img src="assets/images/works-1.webp" alt="" loading="lazy" decoding="async" width="240" height="320" />
+              <span class="exp-card-label"><strong>Ногти</strong><em>премиум-материалы</em></span>
+            </button>
+            <button type="button" class="exp-card" data-exp-card data-exp-href="#podology" data-exp-filter="podology" style="--i:1">
+              <img src="assets/images/extra-9.webp" alt="" loading="lazy" decoding="async" width="240" height="320" />
+              <span class="exp-card-label"><strong>Подология</strong><em>без операций</em></span>
+            </button>
+            <button type="button" class="exp-card" data-exp-card data-exp-href="#works" data-exp-filter="brows" style="--i:2">
+              <img src="assets/images/extra-4.webp" alt="" loading="lazy" decoding="async" width="240" height="320" />
+              <span class="exp-card-label"><strong>Брови</strong><em>точная форма</em></span>
+            </button>
+            <button type="button" class="exp-card" data-exp-card data-exp-href="#works" data-exp-filter="lashes" style="--i:3">
+              <img src="assets/images/extra-7.webp" alt="" loading="lazy" decoding="async" width="240" height="320" />
+              <span class="exp-card-label"><strong>Ресницы</strong><em>выразительный взгляд</em></span>
+            </button>
+            <button type="button" class="exp-card" data-exp-card data-exp-href="#services" style="--i:4">
+              <img src="assets/images/brows-1.webp" alt="" loading="lazy" decoding="async" width="240" height="320" />
+              <span class="exp-card-label"><strong>Массаж</strong><em>шея · спина</em></span>
+            </button>
+            <button type="button" class="exp-card" data-exp-card data-exp-href="#training" style="--i:5">
+              <img src="assets/images/studio-1.webp" alt="" loading="lazy" decoding="async" width="240" height="320" />
+              <span class="exp-card-label"><strong>Обучение</strong><em>с нуля до мастера</em></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section ritual" id="ritual" aria-label="Как проходит визит">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Визит</p>
+          <h2 class="split-title">Как проходит<br /><em>ваш день в YS!</em></h2>
+          <p class="lead">От записи до ухода домой — спокойный ритм, внимание к деталям и комфорт на каждом шаге.</p>
+        </header>
+        <div class="ritual-grid">
+          <article class="ritual-card glass-block reveal tilt-3d" data-tilt data-tilt-intense>
+            <span class="ritual-num">01</span>
+            <h3>Онлайн-запись</h3>
+            <p>Выберите услугу и мастера в YClients — в любое время суток, без звонков.</p>
+          </article>
+          <article class="ritual-card glass-block reveal tilt-3d" data-tilt data-tilt-intense>
+            <span class="ritual-num">02</span>
+            <h3>Встреча в студии</h3>
+            <p>Парковка у входа, чай или кофе, отдельные зоны для маникюра, педикюра и ухода.</p>
+          </article>
+          <article class="ritual-card glass-block reveal tilt-3d" data-tilt data-tilt-intense>
+            <span class="ritual-num">03</span>
+            <h3>Работа мастера</h3>
+            <p>Премиум-материалы, стерильные инструменты и аккуратная техника без спешки.</p>
+          </article>
+          <article class="ritual-card glass-block reveal tilt-3d" data-tilt data-tilt-intense>
+            <span class="ritual-num">04</span>
+            <h3>Результат и забота</h3>
+            <p>Гарантия на услуги, рекомендации по уходу и удобная запись на следующий визит.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="services" aria-label="Услуги и цены">
+      <div class="container">
+        <div class="materials-strip reveal">
+          <p class="materials-label">Материалы и стандарты</p>
+          <ul class="materials-list">
+            <li>Luxio</li>
+            <li>Kinetics</li>
+            <li>Linto</li>
+            <li>IQ Beauty</li>
+            <li>Стерилизация</li>
+            <li>Аппарат со спреем</li>
+            <li>Гарантия</li>
+          </ul>
+        </div>
+
+        <div class="price-catalog" id="prices">
+          <header class="price-catalog-head reveal">
+            <p class="eyebrow">Прайс</p>
+            <h3 class="split-title">Услуги и <em>цены</em></h3>
+            <p class="lead">Актуальный прайс студии — как на Яндекс Картах. Точную стоимость сложных работ уточняйте у администратора.</p>
+          </header>
+
+          <div class="price-tabs reveal" role="tablist" aria-label="Категории услуг">
+            <button class="price-tab is-active" type="button" role="tab" aria-selected="true" data-price-tab="manicure">Маникюр</button>
+            <button class="price-tab" type="button" role="tab" aria-selected="false" data-price-tab="pedicure">Педикюр</button>
+            <button class="price-tab" type="button" role="tab" aria-selected="false" data-price-tab="podology">Подолог</button>
+            <button class="price-tab" type="button" role="tab" aria-selected="false" data-price-tab="lashes">Ресницы</button>
+            <button class="price-tab" type="button" role="tab" aria-selected="false" data-price-tab="brows">Брови</button>
+          </div>
+
+          <div class="price-panels">
+            <div class="price-panel is-active reveal" data-price-panel="manicure" role="tabpanel">
+          <article class="price-card glass-block">
+                <div class="price-card-top">
+                  <h4>Маникюр гигиенический без покрытия</h4>
+                  <strong>1&nbsp;800&nbsp;₽</strong>
+                </div>
+                <p>Маникюр гигиенический (аппаратный, комби, классика) с покрытием прозрачным лаком при желании</p>
+              </article>
+              <article class="price-card glass-block">
+                <div class="price-card-top">
+                  <h4>Снятие + маникюр + покрытие</h4>
+                  <strong>2&nbsp;800&nbsp;₽</strong>
+                </div>
+                <p>Полный комплекс с покрытием и укреплением (без ремонта и дизайна)</p>
+              </article>
+              <article class="price-card glass-block">
+                <div class="price-card-top">
+                  <h4>Маникюр с покрытием френч</h4>
+                  <strong>3&nbsp;300&nbsp;₽</strong>
+                </div>
+                <p>Снятие + маникюр + покрытие + френч</p>
+              </article>
+              <article class="price-card glass-block">
+                <div class="price-card-top">
+                  <h4>Наращивание ногтей</h4>
+                  <strong>5&nbsp;500&nbsp;₽</strong>
+                </div>
+                <p>Маникюр + наращивание без дизайна. Цена при стандартной длине ногтей</p>
+              </article>
+              <article class="price-card glass-block">
+                <div class="price-card-top">
+                  <h4>Наращивание френч</h4>
+                  <strong>6&nbsp;500&nbsp;₽</strong>
+                </div>
+                <p>Маникюр + наращивание ногтей + френч. Цена зависит от длины</p>
+              </article>
+              <article class="price-card glass-block">
+                <div class="price-card-top">
+                  <h4>Детский маникюр</h4>
+                  <strong>1&nbsp;000&nbsp;₽</strong>
+                </div>
+                <p>До 14 лет, гигиенический без покрытия или с прозрачным лаком</p>
+              </article>
+              <article class="price-card glass-block">
+                <div class="price-card-top">
+                  <h4>Мужской маникюр</h4>
+                  <strong>2&nbsp;000&nbsp;₽</strong>
+                </div>
+                <p>Маникюр мужской гигиенический без покрытия</p>
+              </article>
+            </div>
+
+            <div class="price-panel reveal" data-price-panel="pedicure" role="tabpanel" hidden>
+              <article class="price-card glass-block">
+                <div class="price-card-top">
+                  <h4>Педикюр (полный) без покрытия «Подолог»</h4>
+                  <strong>3&nbsp;800&nbsp;₽</strong>
+                </div>
+                <p>Комплексная обработка ногтей, валиков, кутикулы и стопы. Прозрачный лак по желанию. Снятие материала включено</p>
+              </article>
+              <article class="price-card glass-block">
+                <div class="price-card-top">
+                  <h4>Педикюр (полный) с покрытием «Подолог»</h4>
+                  <strong>4&nbsp;800&nbsp;₽</strong>
+                </div>
+                <p>Аппаратная обработка на оборудовании со спреем. Лак / гель-лак / плёнки. Снятие старого материала включено</p>
+              </article>
+              <article class="price-card glass-block">
+                <div class="price-card-top">
+                  <h4>Педикюр мужской</h4>
+                  <strong>3&nbsp;500&nbsp;₽</strong>
+                </div>
+                <p>Педикюр мужской с обработкой стопы и ногтей</p>
+              </article>
+            </div>
+
+            <div class="price-panel reveal" data-price-panel="podology" role="tabpanel" hidden>
+              <article class="price-card glass-block">
+                <div class="price-card-top">
+                  <h4>Консультация подолога</h4>
+                  <strong>1&nbsp;500&nbsp;₽</strong>
+                </div>
+                <p>Помощь с проблемами ногтей гуманными методами — с сохранением красоты и здоровья</p>
+              </article>
+              <article class="price-card glass-block">
+                <div class="price-card-top">
+                  <h4>Парамедицинский маникюр</h4>
+                  <strong>3&nbsp;000&nbsp;₽</strong>
+                </div>
+                <p>Гигиеническая обработка ногтей при онихолизисе, онихомикозе, травмах и др.</p>
+              </article>
+              <article class="price-card glass-block">
+                <div class="price-card-top">
+                  <h4>Работа с вросшим ногтем</h4>
+                  <strong>5&nbsp;000&nbsp;₽</strong>
+                </div>
+                <p>Точная стоимость и целесообразность — после очной консультации специалиста</p>
+              </article>
+              <article class="price-card glass-block">
+                <div class="price-card-top">
+                  <h4>Работа с бородавкой</h4>
+                  <strong>5&nbsp;000&nbsp;₽</strong>
+                </div>
+                <p>Точная стоимость и целесообразность — после очной консультации специалиста</p>
+              </article>
+              <article class="price-card glass-block">
+                <div class="price-card-top">
+                  <h4>Педикюр у подолога</h4>
+                  <strong>7&nbsp;500&nbsp;₽</strong>
+                </div>
+                <p>Полная гигиеническая обработка при онихолизисе, онихомикозе, деформациях, мозолях, гиперкератозе, диабете и др.</p>
+              </article>
+            </div>
+
+            <div class="price-panel reveal" data-price-panel="lashes" role="tabpanel" hidden>
+              <article class="price-card glass-block">
+                <div class="price-card-top">
+                  <h4>Ламинирование ресниц</h4>
+                  <strong>3&nbsp;000&nbsp;₽</strong>
+                </div>
+                <p>Окрашивание и подкручивание + ботокс. Эффект туши на 3–4 недели</p>
+              </article>
+              <article class="price-card glass-block">
+                <div class="price-card-top">
+                  <h4>Наращивание ресниц (классика)</h4>
+                  <strong>3&nbsp;500&nbsp;₽</strong>
+                </div>
+                <p>Одинарный объём. Снятие старых ресниц включено. Эффекты и цвет — отдельно</p>
+              </article>
+              <article class="price-card glass-block">
+                <div class="price-card-top">
+                  <h4>Наращивание ресниц 2D</h4>
+                  <strong>4&nbsp;200&nbsp;₽</strong>
+                </div>
+                <p>Снятие старых ресниц включено. Эффекты и цветные ресницы оплачиваются отдельно</p>
+              </article>
+              <article class="price-card glass-block">
+                <div class="price-card-top">
+                  <h4>Наращивание ресниц 3D</h4>
+                  <strong>4&nbsp;800&nbsp;₽</strong>
+                </div>
+                <p>Снятие старых ресниц включено. Эффекты и цветные ресницы оплачиваются отдельно</p>
+              </article>
+              <article class="price-card glass-block">
+                <div class="price-card-top">
+                  <h4>Наращивание «Голливуд»</h4>
+                  <strong>5&nbsp;800&nbsp;₽</strong>
+                </div>
+                <p>Пучки на каждую ресницу — густота и выразительный взгляд. Снятие включено</p>
+              </article>
+            </div>
+
+            <div class="price-panel reveal" data-price-panel="brows" role="tabpanel" hidden>
+              <article class="price-card glass-block">
+                <div class="price-card-top">
+                  <h4>Коррекция и окрашивание бровей</h4>
+                  <strong>2&nbsp;000&nbsp;₽</strong>
+                </div>
+                <p>Коррекция (воск / пинцет) и окрашивание бровей краской</p>
+              </article>
+              <article class="price-card glass-block">
+                <div class="price-card-top">
+                  <h4>Ламинирование бровей</h4>
+                  <strong>3&nbsp;000&nbsp;₽</strong>
+                </div>
+                <p>Комплекс: ламинирование + коррекция + окрашивание (~1 ч)</p>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-cta">
+          <a class="btn btn-primary btn-magnetic" href="https://n495712.yclients.com/" target="_blank" rel="noopener">Прайс и запись 24/7</a>
+          <a class="btn btn-ghost" href="https://netmonet.co/qr/223713/groups/0?o=4" target="_blank" rel="noopener">Подарить сертификат</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="about-copy reveal">
+          <p class="eyebrow">О студии</p>
+          <h2 class="split-title">Пространство, где думают<br /><em>о деталях</em></h2>
+          <p class="lead">Специалисты — наша особая гордость. Опытные мастера с регулярным повышением навыков создают современный, качественный и безопасный уход.</p>
+          <ul class="feature-list">
+            <li>Раздельные зоны маникюра, педикюра и других услуг</li>
+            <li>Современное профессиональное оборудование</li>
+            <li>Педикюр на аппарате со спреем</li>
+            <li>Материалы премиум-сегмента (Luxio, Kinetics, Linto, IQ)</li>
+            <li>Гарантия на все услуги студии</li>
+            <li>Комплиментарное меню</li>
+            <li>Собственная парковка на территории</li>
+          </ul>
+          <div class="stat-strip" data-stats>
+            <div class="stat-item">
+              <strong><span data-count="5" data-decimals="1">0</span></strong>
+              <span>рейтинг на Картах</span>
+            </div>
+            <div class="stat-item">
+              <strong><span data-count="306">0</span>+</strong>
+              <span>оценок гостей</span>
+            </div>
+            <div class="stat-item">
+              <strong><span data-count="9">0</span>–21</strong>
+              <span>ежедневно</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-gallery reveal">
+          <img src="assets/images/studio-1.webp" alt="Интерьер студии YS!" loading="lazy" class="about-img main tilt-3d" data-tilt />
+          <img src="assets/images/studio-2.webp" alt="Рабочая зона студии" loading="lazy" class="about-img side tilt-3d" data-tilt />
+          <img src="assets/images/works-5.webp" alt="Работы мастеров" loading="lazy" class="about-img side tilt-3d" data-tilt />
+        </div>
+      </div>
+    </section>
+
+    <section class="section podology" id="podology">
+      <div class="podology-glow" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-head light">
+          <p class="eyebrow">Подология</p>
+          <h2 class="split-title">Проблемы ногтей —<br /><em>без боли и операций</em></h2>
+          <p class="lead">Наши подологи работают с любыми патологиями ногтей и кожи стоп и кистей у клиентов любого возраста. Сотрудничаем с врачами, медицинскими центрами и лабораториями.</p>
+        </header>
+        <div class="podology-grid">
+          <article class="pod-item glass-block reveal"><h3>Подологический педикюр</h3><p>При патологиях ногтей и кожи стоп — решение проблем и профилактика</p></article>
+          <article class="pod-item glass-block reveal"><h3>Парамедицинский маникюр</h3><p>При патологиях ногтей и кожи кистей рук</p></article>
+          <article class="pod-item glass-block reveal"><h3>Грибковая инфекция</h3><p>Восстановление ногтей и кожи при грибковом поражении</p></article>
+          <article class="pod-item glass-block reveal"><h3>Вросший ноготь</h3><p>Быстрое и безболезненное устранение без операции и реабилитации</p></article>
+          <article class="pod-item glass-block reveal"><h3>Мозоли</h3><p>Работа с мозолями и омозолелостями, восстановление кожи</p></article>
+          <article class="pod-item glass-block reveal"><h3>Бородавки</h3><p>Щадящий, безболезненный и эффективный метод</p></article>
+          <article class="pod-item glass-block reveal span-full"><h3>Коррекционная система</h3><p>Работа с деформированными ногтями любой сложности — ортониксия и долгосрочная коррекция формы</p></article>
+        </div>
+        <div class="section-cta">
+          <a class="btn btn-primary btn-magnetic" href="https://n495712.yclients.com/" target="_blank" rel="noopener">Записаться</a>
+          <a class="btn btn-outline-light btn-magnetic" href="tel:+79951200086">Позвонить</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section works" id="works">
+      <div class="container">
+        <div class="works-top">
+          <header class="section-head">
+            <p class="eyebrow">Портфолио</p>
+            <h2 class="split-title">Работы наших <em>мастеров</em></h2>
+          </header>
+          <div class="works-tabs" role="tablist" aria-label="Категории работ">
+            <button class="tab is-active" data-filter="all" role="tab" aria-selected="true">Все</button>
+            <button class="tab" data-filter="nails" role="tab" aria-selected="false">Ногти</button>
+            <button class="tab" data-filter="brows" role="tab" aria-selected="false">Брови</button>
+            <button class="tab" data-filter="lashes" role="tab" aria-selected="false">Ресницы</button>
+            <button class="tab" data-filter="podology" role="tab" aria-selected="false">Подология</button>
+          </div>
+        </div>
+        <div class="works-grid">
+          <figure tabindex="0" role="button" aria-label="Открыть: Маникюр nude" class="work-item tilt-3d" data-tilt data-tilt-intense data-works-open data-cat="nails">
+            <img src="assets/images/works-1.webp" alt="Маникюр nude" loading="lazy" />
+            <figcaption>Ногти</figcaption>
+          <span class="work-zoom" aria-hidden="true"></span>
+          </figure>
+          <figure tabindex="0" role="button" aria-label="Открыть: Красный маникюр" class="work-item tilt-3d" data-tilt data-tilt-intense data-works-open data-cat="nails">
+            <img src="assets/images/extra-2.webp" alt="Красный маникюр" loading="lazy" />
+            <figcaption>Ногти</figcaption>
+          <span class="work-zoom" aria-hidden="true"></span>
+          </figure>
+          <figure tabindex="0" role="button" aria-label="Открыть: Перламутровый маникюр" class="work-item tilt-3d" data-tilt data-tilt-intense data-works-open data-cat="nails">
+            <img src="assets/images/podology-1.webp" alt="Перламутровый маникюр" loading="lazy" />
+            <figcaption>Ногти</figcaption>
+          <span class="work-zoom" aria-hidden="true"></span>
+          </figure>
+          <figure tabindex="0" role="button" aria-label="Открыть: Французский педикюр" class="work-item tilt-3d" data-tilt data-tilt-intense data-works-open data-cat="nails">
+            <img src="assets/images/extra-3.webp" alt="Французский педикюр" loading="lazy" />
+            <figcaption>Ногти</figcaption>
+          <span class="work-zoom" aria-hidden="true"></span>
+          </figure>
+          <figure tabindex="0" role="button" aria-label="Открыть: Оформление бровей" class="work-item tilt-3d" data-tilt data-tilt-intense data-works-open data-cat="brows">
+            <img src="assets/images/extra-4.webp" alt="Оформление бровей" loading="lazy" />
+            <figcaption>Брови</figcaption>
+          <span class="work-zoom" aria-hidden="true"></span>
+          </figure>
+          <figure tabindex="0" role="button" aria-label="Открыть: Брови до и после" class="work-item tilt-3d" data-tilt data-tilt-intense data-works-open data-cat="brows">
+            <img src="assets/images/extra-6.webp" alt="Брови до и после" loading="lazy" />
+            <figcaption>Брови</figcaption>
+          <span class="work-zoom" aria-hidden="true"></span>
+          </figure>
+          <figure tabindex="0" role="button" aria-label="Открыть: Наращивание ресниц" class="work-item tilt-3d" data-tilt data-tilt-intense data-works-open data-cat="lashes">
+            <img src="assets/images/extra-7.webp" alt="Наращивание ресниц" loading="lazy" />
+            <figcaption>Ресницы</figcaption>
+          <span class="work-zoom" aria-hidden="true"></span>
+          </figure>
+          <figure tabindex="0" role="button" aria-label="Открыть: Обработка стопы" class="work-item tilt-3d" data-tilt data-tilt-intense data-works-open data-cat="podology">
+            <img src="assets/images/extra-9.webp" alt="Обработка стопы" loading="lazy" />
+            <figcaption>Подология</figcaption>
+          <span class="work-zoom" aria-hidden="true"></span>
+          </figure>
+          <figure tabindex="0" role="button" aria-label="Открыть: Результат подологии" class="work-item tilt-3d" data-tilt data-tilt-intense data-works-open data-cat="podology">
+            <img src="assets/images/podology-3.webp" alt="Результат подологии" loading="lazy" />
+            <figcaption>Подология</figcaption>
+          <span class="work-zoom" aria-hidden="true"></span>
+          </figure>
+          <figure tabindex="0" role="button" aria-label="Открыть: Дизайн ногтей" class="work-item tilt-3d" data-tilt data-tilt-intense data-works-open data-cat="nails">
+            <img src="assets/images/nails-2.webp" alt="Дизайн ногтей" loading="lazy" />
+            <figcaption>Ногти</figcaption>
+          <span class="work-zoom" aria-hidden="true"></span>
+          </figure>
+          <figure tabindex="0" role="button" aria-label="Открыть: Работа мастера" class="work-item tilt-3d" data-tilt data-tilt-intense data-works-open data-cat="nails">
+            <img src="assets/images/nails-3.webp" alt="Работа мастера" loading="lazy" />
+            <figcaption>Ногти</figcaption>
+          <span class="work-zoom" aria-hidden="true"></span>
+          </figure>
+          <figure tabindex="0" role="button" aria-label="Открыть: Ногтевой сервис" class="work-item tilt-3d" data-tilt data-tilt-intense data-works-open data-cat="nails">
+            <img src="assets/images/works-3.webp" alt="Ногтевой сервис" loading="lazy" />
+            <figcaption>Ногти</figcaption>
+          <span class="work-zoom" aria-hidden="true"></span>
+          </figure>
+          <figure tabindex="0" role="button" aria-label="Открыть: Брови" class="work-item tilt-3d" data-tilt data-tilt-intense data-works-open data-cat="brows">
+            <img src="assets/images/brows-2.webp" alt="Брови" loading="lazy" />
+            <figcaption>Брови</figcaption>
+          <span class="work-zoom" aria-hidden="true"></span>
+          </figure>
+          <figure tabindex="0" role="button" aria-label="Открыть: Ресницы" class="work-item tilt-3d" data-tilt data-tilt-intense data-works-open data-cat="lashes">
+            <img src="assets/images/lashes-1.webp" alt="Ресницы" loading="lazy" />
+            <figcaption>Ресницы</figcaption>
+          <span class="work-zoom" aria-hidden="true"></span>
+          </figure>
+          <figure tabindex="0" role="button" aria-label="Открыть: Маникюр" class="work-item tilt-3d" data-tilt data-tilt-intense data-works-open data-cat="nails">
+            <img src="assets/images/extra-5.webp" alt="Маникюр" loading="lazy" />
+            <figcaption>Ногти</figcaption>
+          <span class="work-zoom" aria-hidden="true"></span>
+          </figure>
+          <figure tabindex="0" role="button" aria-label="Открыть: Подология" class="work-item tilt-3d" data-tilt data-tilt-intense data-works-open data-cat="podology">
+            <img src="assets/images/extra-10.webp" alt="Подология" loading="lazy" />
+            <figcaption>Подология</figcaption>
+          <span class="work-zoom" aria-hidden="true"></span>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section training" id="training">
+      <div class="container training-grid">
+        <div class="training-visual reveal tilt-3d" data-tilt>
+          <img src="assets/images/studio-1.webp" alt="Учебный центр YS!" loading="lazy" />
+        </div>
+        <div class="training-copy reveal">
+          <p class="eyebrow">Учебный центр</p>
+          <h2 class="split-title">Освойте профессию<br /><em>мастера ногтевого сервиса</em></h2>
+          <p class="lead">Ярослава Сытенко передаёт многолетний опыт в эстетике, подологии и психологии общения. Учим думать и анализировать — не просто красиво красить ногти.</p>
+          <ul class="check-list">
+            <li>Рассрочка и кредит от банков</li>
+            <li>Курсы от 1 дня до 1 месяца — любой уровень</li>
+            <li>Всё необходимое предоставляет школа</li>
+            <li>Сертификат по итогам обучения</li>
+            <li>Поддержка в чате с преподавателем</li>
+            <li>Помощь в трудоустройстве</li>
+          </ul>
+        </div>
+      </div>
+      <div class="container courses">
+        <article class="course glass-block reveal tilt-3d" data-tilt data-tilt-intense>
+          <h3>Базовый курс по маникюру</h3>
+          <p>С нуля, с маленьким опытом, после перерыва или для закрытия пробелов в знаниях.</p>
+          <ul>
+            <li>Инструменты, материалы, оборудование</li>
+            <li>Санитарные нормы, дезинфекция, стерилизация</li>
+            <li>Строение ногтей и кожи, заболевания</li>
+            <li>Комбинированный маникюр с гель-лаком</li>
+            <li>Архитектура, укрепление, дизайны</li>
+            <li>Психология клиента и портфолио</li>
+          </ul>
+          <div class="course-prices">
+            <div><span>5 дней</span><strong>35 000 ₽</strong></div>
+            <div><span>1 месяц</span><strong>100 000 ₽</strong></div>
+            <div><span>Стажировка 1 день</span><strong>6 000 ₽</strong></div>
+          </div>
+        </article>
+        <article class="course glass-block reveal tilt-3d" data-tilt data-tilt-intense>
+          <h3>Курс по педикюру</h3>
+          <p>Для мастеров с опытом работы аппаратом от 6 месяцев.</p>
+          <ul>
+            <li>Санитарные нормы кабинета педикюра</li>
+            <li>Анатомия стопы, строение ногтей и кожи</li>
+            <li>Заболевания и границы компетенции</li>
+            <li>Покрытия: гель-лак, лак, плёнки</li>
+            <li>Юридическая и финансовая защита мастера</li>
+          </ul>
+          <div class="course-prices">
+            <div><span>1 день (1–2 модели)</span><strong>15 000 ₽</strong></div>
+            <div><span>2 дня (4 модели)</span><strong>25 000 ₽</strong></div>
+            <div><span>Стажировка 1 день</span><strong>10 000 ₽</strong></div>
+          </div>
+        </article>
+        <article class="course glass-block reveal tilt-3d" data-tilt data-tilt-intense>
+          <h3>Индивидуальная работа</h3>
+          <p>По любому направлению в маникюре, педикюре и организационным вопросам.</p>
+          <div class="course-prices single">
+            <div><span>1 день</span><strong>15 000 ₽</strong></div>
+          </div>
+        </article>
+      </div>
+      <div class="container section-cta">
+        <a class="btn btn-primary btn-lg btn-magnetic" href="https://wa.me/79951200086?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D1%85%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D1%83%D1%80%D1%81" target="_blank" rel="noopener">Записаться на курс</a>
+      </div>
+    </section>
+
+        <section class="section reviews" id="reviews" data-reviews-root>
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Яндекс Карты</p>
+          <h2 class="split-title">Отзывы наших <em>гостей</em></h2>
+          <p class="lead reviews-lead">Реальные отзывы с Яндекс Карт — фильтруйте по услуге и оценке.</p>
+        </header>
+
+        <div class="reviews-summary reveal" id="reviewsSummary" aria-live="polite">
+          <div class="reviews-score">
+            <div class="reviews-score-main">
+              <span class="reviews-score-value" id="reviewsRating">5.0</span>
+              <div class="reviews-score-meta">
+                <div class="stars reviews-score-stars" id="reviewsStars" aria-label="5 из 5">★★★★★</div>
+                <p><strong id="reviewsRatingsCount">306</strong> оценок · <strong id="reviewsTotalCount">208</strong> отзывов</p>
+              </div>
+            </div>
+            <div class="reviews-summary-actions">
+              <a class="btn btn-primary btn-magnetic" id="reviewsWriteLink" href="https://yandex.ru/maps/org/ys/141096527602/reviews/" target="_blank" rel="noopener">Оставить отзыв</a>
+              <a class="btn btn-ghost" id="reviewsAllLink" href="https://yandex.ru/maps/org/ys/141096527602/reviews/" target="_blank" rel="noopener">Все на Картах</a>
+            </div>
+          </div>
+          <div class="reviews-aspects" id="reviewsAspects" role="list"></div>
+        </div>
+
+        <div class="reviews-toolbar reveal" id="reviewsToolbar">
+          <div class="reviews-filters" role="tablist" aria-label="Фильтр по услугам" id="reviewsTopicFilters">
+            <button type="button" class="reviews-chip is-active" data-topic="all" role="tab" aria-selected="true">Все</button>
+            <button type="button" class="reviews-chip" data-topic="nails" role="tab" aria-selected="false">Маникюр</button>
+            <button type="button" class="reviews-chip" data-topic="pedicure" role="tab" aria-selected="false">Педикюр</button>
+            <button type="button" class="reviews-chip" data-topic="podology" role="tab" aria-selected="false">Подология</button>
+            <button type="button" class="reviews-chip" data-topic="brows" role="tab" aria-selected="false">Брови</button>
+            <button type="button" class="reviews-chip" data-topic="lashes" role="tab" aria-selected="false">Ресницы</button>
+            <button type="button" class="reviews-chip" data-topic="massage" role="tab" aria-selected="false">Массаж</button>
+            <button type="button" class="reviews-chip" data-topic="atmosphere" role="tab" aria-selected="false">Атмосфера</button>
+          </div>
+
+          <div class="reviews-controls">
+            <div class="reviews-rating-filters" role="group" aria-label="Фильтр по оценке" id="reviewsRatingFilters">
+              <button type="button" class="reviews-mini is-active" data-rating="all">Все ★</button>
+              <button type="button" class="reviews-mini" data-rating="5">5</button>
+              <button type="button" class="reviews-mini" data-rating="4">4+</button>
+              <button type="button" class="reviews-mini" data-rating="low">1–3</button>
+              <button type="button" class="reviews-mini" data-rating="photo">С фото</button>
+            </div>
+            <label class="reviews-sort">
+              <span class="visually-hidden">Сортировка</span>
+              <select id="reviewsSort">
+                <option value="newest">Сначала новые</option>
+                <option value="oldest">Сначала старые</option>
+                <option value="rating-desc">Высокий рейтинг</option>
+                <option value="rating-asc">Низкий рейтинг</option>
+                <option value="longest">Подробные</option>
+              </select>
+            </label>
+            <label class="reviews-search">
+              <span class="visually-hidden">Поиск по отзывам</span>
+              <input type="search" id="reviewsSearch" placeholder="Поиск: мастер, кофе, парковка…" autocomplete="off" />
+            </label>
+          </div>
+          <p class="reviews-count" id="reviewsCount">Загрузка отзывов…</p>
+        </div>
+
+        <div class="reviews-grid" id="reviewsGrid" aria-live="polite"></div>
+        <div class="reviews-empty" id="reviewsEmpty" hidden>
+          <p>Нет отзывов по выбранным фильтрам. Попробуйте сбросить поиск или выбрать другую категорию.</p>
+          <div class="reviews-empty-actions">
+            <button type="button" class="btn btn-outline" id="reviewsReset">Сбросить фильтры</button>
+            <a class="btn btn-primary" href="https://yandex.ru/maps/org/ys/141096527602/reviews/" target="_blank" rel="noopener">Отзывы на Картах</a>
+          </div>
+        </div>
+        <div class="reviews-more" id="reviewsMoreWrap" hidden>
+          <button type="button" class="btn btn-outline" id="reviewsMore">Показать ещё</button>
+        </div>
+
+        <details class="reviews-widget reveal" id="reviewsWidget">
+          <summary>Официальный виджет Яндекс Карт</summary>
+          <div class="reviews-widget-frame">
+            <iframe
+              title="Отзывы YS! Studio на Яндекс Картах"
+              data-src="https://yandex.ru/maps-reviews-widget/141096527602?comments"
+              loading="lazy"
+            ></iframe>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section promo" id="promo">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Акции и привилегии</p>
+          <h2 class="split-title">Бонусы для наших <em>гостей</em></h2>
+        </header>
+        <div class="promo-row">
+          <article class="promo-block glass-block reveal tilt-3d" data-tilt data-tilt-intense><span class="promo-num">01</span><h3>День рождения</h3><p>Персональные предложения на день рождения для клиентов салона — приятный бонус к любимым услугам.</p></article>
+          <article class="promo-block glass-block reveal tilt-3d" data-tilt data-tilt-intense><span class="promo-num">02</span><h3>Новым клиентам</h3><p>1 000 бонусов = 1 000 ₽ — ими можно оплатить следующие визиты и собирать кэшбек дальше.</p></article>
+          <article class="promo-block glass-block reveal tilt-3d" data-tilt data-tilt-intense><span class="promo-num">03</span><h3>Выгодные сеты</h3><p>Комплексы услуг подробно представлены в онлайн-записи — маникюр + брови, педикюр + уход и другие.</p></article>
+          <article class="promo-block glass-block reveal tilt-3d" data-tilt data-tilt-intense><span class="promo-num">04</span><h3>Подарочный сертификат</h3><p>Электронный сертификат на любую сумму — идеальный подарок без поиска «что подарить».</p></article>
+        </div>
+        <div class="section-cta">
+          <a class="btn btn-primary btn-magnetic" href="https://n495712.yclients.com/" target="_blank" rel="noopener">Смотреть в записи</a>
+          <a class="btn btn-ghost" href="https://netmonet.co/qr/223713/groups/0?o=4" target="_blank" rel="noopener">Подарить сертификат</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section vacancies" id="vacancies">
+      <div class="container vacancies-grid">
+        <div class="vacancies-copy reveal">
+          <p class="eyebrow">Вакансии</p>
+          <h2 class="split-title">Присоединяйтесь<br /><em>к команде YS!</em></h2>
+          <p class="lead">Ищем влюблённых в своё дело людей. Открыты позиции мастера ногтевого сервиса и администратора — в том числе без опыта.</p>
+          <ul class="check-list">
+            <li>Всё необходимое для работы предоставляет студия</li>
+            <li>Оснащённые рабочие места, раздельные зоны</li>
+            <li>График преимущественно 2/2</li>
+            <li>Оплата до 40% от чека · 50–130 тыс. ₽ после стажировки</li>
+            <li>Официальное трудоустройство и полный соцпакет</li>
+            <li>Обучение и переподготовка в нашей школе</li>
+          </ul>
+          <a class="btn btn-primary btn-magnetic" href="https://t.me/YaroslavaSytenko" target="_blank" rel="noopener">Откликнуться</a>
+        </div>
+        <div class="vacancies-visual reveal tilt-3d" data-tilt>
+          <img src="assets/images/massage-1.webp" alt="Команда студии YS!" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+        <section class="section contacts" id="contacts">
+      <div class="container contacts-grid">
+        <div class="contacts-copy reveal">
+          <p class="eyebrow">Контакты</p>
+          <h2 class="split-title">Ждём вас<br /><em>в центре города</em></h2>
+          <p class="lead">Работаем ежедневно с 9:00 до 21:00</p>
+          <a class="contacts-rating" href="#reviews">
+            <span class="contacts-rating-score">5.0</span>
+            <span class="contacts-rating-text">
+              <strong>Яндекс Карты</strong>
+              <em>306 оценок · 208 отзывов</em>
+            </span>
+          </a>
+          <address class="contact-card">
+            <p>
+              <strong>Адрес</strong>
+              <a href="https://yandex.ru/maps/org/ys/141096527602/" target="_blank" rel="noopener">г. Домодедово, Каширское шоссе, 40к2</a>
+              <span class="contact-meta">2 этаж · Центральный мкр.</span>
+            </p>
+            <p>
+              <strong>Телефон</strong>
+              <a href="tel:+79951200086">+7 995 120-00-86</a>
+            </p>
+            <p>
+              <strong>Онлайн-запись</strong>
+              <a href="https://n495712.yclients.com/" target="_blank" rel="noopener">Прайс и запись 24/7</a>
+            </p>
+          </address>
+
+          <div class="socials social-icons social-icons--lg" aria-label="Мы в соцсетях">
+            <a class="social-icon" href="https://t.me/ys_studio" target="_blank" rel="noopener" aria-label="Telegram">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.788.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+              <span>Telegram</span>
+            </a>
+            <a class="social-icon" href="https://instagram.com/ys_studio.domodedovo/" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+              <span>Instagram</span>
+            </a>
+            <a class="social-icon" href="https://vk.ru/ys.studio" target="_blank" rel="noopener" aria-label="ВКонтакте">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.684 0H8.316C1.592 0 0 1.592 0 8.316v7.368C0 22.408 1.592 24 8.316 24h7.368C22.408 24 24 22.408 24 15.684V8.316C24 1.592 22.408 0 15.684 0zm3.692 17.123h-1.744c-.66 0-.864-.525-2.05-1.727-1.033-1-1.49-1.135-1.744-1.135-.356 0-.458.102-.458.593v1.575c0 .424-.135.678-1.253.678-1.846 0-3.896-1.118-5.335-3.202C4.624 10.857 4.03 8.57 4.03 8.096c0-.254.102-.491.593-.491h1.744c.44 0 .61.203.78.678.863 2.49 2.303 4.675 2.896 4.675.22 0 .322-.102.322-.66V9.721c-.068-1.186-.695-1.287-.695-1.71 0-.203.17-.407.44-.407h2.744c.373 0 .508.203.508.643v3.473c0 .372.17.508.271.508.22 0 .407-.136.813-.542 1.254-1.406 2.151-3.574 2.151-3.574.119-.254.322-.491.763-.491h1.744c.525 0 .643.27.525.643-.22 1.017-2.354 4.031-2.354 4.031-.186.305-.254.44 0 .78.186.254.796.779 1.203 1.253.745.847 1.32 1.558 1.473 2.05.17.49-.085.744-.576.744z"/></svg>
+              <span>ВКонтакте</span>
+            </a>
+            <a class="social-icon" href="https://max.ru/join/qhBrTqQPUt7L2d5hsHQQKF2PxEVGp6JD-_bb-DriKPI" target="_blank" rel="noopener" aria-label="Max">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2C6.48 2 2 6.02 2 11.05c0 2.92 1.5 5.5 3.84 7.2V22l3.52-1.94c.84.23 1.72.36 2.64.36 5.52 0 10-4.02 10-9.05S17.52 2 12 2zm1.08 12.15-2.52-2.7-4.92 2.7 5.4-5.76 2.58 2.7 4.86-2.7-5.4 5.76z"/></svg>
+              <span>Max</span>
+            </a>
+          </div>
+          <div class="route-links">
+            <a class="btn btn-outline-light btn-magnetic" href="https://yandex.ru/maps/org/ys/141096527602/" target="_blank" rel="noopener">Как проехать</a>
+            <a class="btn btn-primary btn-magnetic" href="https://n495712.yclients.com/" target="_blank" rel="noopener">Записаться</a>
+          </div>
+        </div>
+        <div class="contacts-map reveal">
+          <div class="map-frame">
+            <span class="map-corner map-corner-tl" aria-hidden="true"></span>
+            <span class="map-corner map-corner-tr" aria-hidden="true"></span>
+            <span class="map-corner map-corner-bl" aria-hidden="true"></span>
+            <span class="map-corner map-corner-br" aria-hidden="true"></span>
+            <a class="map-badge" href="https://yandex.ru/maps/org/ys/141096527602/" target="_blank" rel="noopener">
+              <img src="assets/images/logo.webp" alt="" width="28" height="28" />
+              <div>
+                <strong>YS! Studio</strong>
+                <span>Каширское ш., 40к2</span>
+              </div>
+            </a>
+            <iframe
+              title="Карта — YS! Studio, Домодедово, Каширское шоссе 40к2"
+              data-src="https://yandex.ru/map-widget/v1/?ol=biz&oid=141096527602&z=17&ll=37.763225%2C55.438461&lang=ru_RU"
+              loading="lazy"
+              allowfullscreen
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+    <footer class="footer">
+    <div class="footer-glow" aria-hidden="true"></div>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="footer-logo" href="#top" aria-label="YS! Studio">
+            <img src="assets/images/logo.webp" alt="YS!" width="56" height="56" />
+            <span class="logo-text">YS!<small>Studio</small></span>
+          </a>
+          <p class="footer-tagline">Ногтевой сервис, подология, брови, ресницы и массаж в сердце Домодедово</p>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-heading">Навигация</h3>
+          <ul class="footer-links">
+            <li><a href="#services">Услуги</a></li>
+            <li><a href="#about">Студия</a></li>
+            <li><a href="#works">Работы</a></li>
+            <li><a href="#reviews">Отзывы</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-heading">Контакты</h3>
+          <ul class="footer-links footer-contacts">
+            <li><a href="tel:+79951200086">+7 995 120-00-86</a></li>
+            <li><span>Ежедневно 9:00–21:00</span></li>
+            <li><a href="https://n495712.yclients.com/" target="_blank" rel="noopener">Онлайн-запись</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-legal">
+          <p>ИП Сытенко Ярослава Олеговна</p>
+          <p>ИНН 860238283394 · ОГРНИП 322861700015455</p>
+        </div>
+        <p class="footer-copy">© <span id="year"></span> YS! Studio · Домодедово</p>
+      </div>
+    </div>
+  </footer>
+
+  <a class="float-book btn-magnetic" href="https://n495712.yclients.com/" target="_blank" rel="noopener">Запись</a>
+
+  <div class="works-lightbox" id="worksLightbox" hidden>
+    <div class="works-lightbox-backdrop" data-works-close tabindex="-1"></div>
+    <div class="works-lightbox-dialog" role="dialog" aria-modal="true" aria-label="Работа мастера" tabindex="-1">
+      <button type="button" class="works-lightbox-close" data-works-close aria-label="Закрыть"><span aria-hidden="true">×</span></button>
+      <button type="button" class="works-lightbox-nav is-prev" data-works-prev aria-label="Предыдущая"><span aria-hidden="true">‹</span></button>
+      <figure class="works-lightbox-figure">
+        <img id="worksLightboxImg" alt="" />
+        <figcaption class="works-lightbox-caption" id="worksLightboxCaption"></figcaption>
+      </figure>
+      <button type="button" class="works-lightbox-nav is-next" data-works-next aria-label="Следующая"><span aria-hidden="true">›</span></button>
+    </div>
+  </div>
+
+  <div class="review-lightbox" id="reviewLightbox" hidden>
+    <div class="review-lightbox-backdrop" data-lightbox-close tabindex="-1"></div>
+    <div
+      class="review-lightbox-dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Фото из отзыва"
+      tabindex="-1"
+    >
+      <button type="button" class="review-lightbox-close" data-lightbox-close aria-label="Закрыть">
+        <span aria-hidden="true">×</span>
+      </button>
+      <button type="button" class="review-lightbox-nav is-prev" data-lightbox-prev aria-label="Предыдущее фото">
+        <span aria-hidden="true">‹</span>
+      </button>
+      <figure class="review-lightbox-figure">
+        <img id="reviewLightboxImg" alt="Фото из отзыва" />
+        <figcaption class="review-lightbox-caption" id="reviewLightboxCaption"></figcaption>
+      </figure>
+      <button type="button" class="review-lightbox-nav is-next" data-lightbox-next aria-label="Следующее фото">
+        <span aria-hidden="true">›</span>
+      </button>
+    </div>
+  </div>
+
+  <script src="data/reviews-data.js?v=6" defer></script>
+  <script src="script.js?v=6" defer></script>
+</body>
+</html>

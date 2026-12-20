@@ -1,0 +1,12 @@
+# Служебные и временные файлы
+scripts/
+index.restored-from-transcript.html
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Инструменты агентов
+.serena/
+.playwright-mcp/
+.kilo/cache/
